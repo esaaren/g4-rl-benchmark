@@ -1,3 +1,4 @@
+This quick guide will walk you through running verl on a single G4 (RTX PRO 6000) VM on GCP.
 
 
 # 1. Exports 
